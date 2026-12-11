@@ -1,5 +1,9 @@
 # SmartRail
 
+| **Name** | SAIDEEP NAIK |
+|---|---|
+| **USN** | 1BM25AI434 |
+
 **Comparative Performance Analysis of Genetic Algorithm and Firefly Algorithm for Railway Train Scheduling Optimization**
 
 An interactive simulation based on the Karwar–Goa section of the Konkan Railway. Two algorithms, written from scratch, solve the same problem: choose better departure times so that trains on a single track wait less and arrive with less delay.
