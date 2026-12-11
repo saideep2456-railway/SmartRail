@@ -1,0 +1,7 @@
+﻿Train,Name,From,To,Original departure,Optimized departure,Departure change (min),Original arrival,Optimized arrival,Initial delay (min),Delay (min),Waiting (min),Status
+101,Sagar Express,Karwar,Madgaon,08:00,07:50,-10,09:04,08:55,0,0,1,On time
+102,Goa Passenger,Madgaon,Karwar,08:10,08:16,6,09:32,09:47,25,15,9,15 min late
+103,Konkan Superfast,Karwar,Balli,08:30,08:38,8,09:08,09:16,18,8,0,8 min late
+104,Balli Passenger,Balli,Karwar,08:45,09:18,33,09:45,10:18,43,33,0,33 min late
+105,Coastal Express,Madgaon,Karwar,09:20,09:34,14,10:24,10:39,25,15,1,15 min late
+106,Karwar Passenger,Karwar,Madgaon,09:35,09:25,-10,10:57,10:54,7,0,7,On time

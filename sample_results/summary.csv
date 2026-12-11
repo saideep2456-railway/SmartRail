@@ -1,0 +1,4 @@
+﻿Scenario,Trains,Delay,Waiting,GA cost,FA cost,Test,GA score,FA score,Winner
+Normal Operations,6,118 → 71,118 → 18,119.9,116.2,p = 0.013,89.2,93.3,FA
+High Train Density,10,215 → 145,215 → 47,222.1,217.8,p = 0.009,95.2,94.8,Inconclusive
+Heavy Congestion,15,634 → 417,634 → 137,568.0,564.2,p = 0.569,95.6,95.4,Inconclusive
