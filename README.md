@@ -43,7 +43,7 @@ If you see "An Application Control policy has blocked this file", Windows 11 Sma
 5. **Performance Analysis** – charts, 30 runs per algorithm, Mann–Whitney test.
 6. **Optimized Solution & Final Verdict** – the winner, if the evidence supports one.
 
-*Understand How It Works* explains everything in pictures. *Report & Export* creates the AAT report as a PDF.
+*Understand How It Works* explains everything in pictures.
 
 ## The model
 
@@ -79,6 +79,35 @@ Delay and waiting are in minutes: initial timetable → best optimized timetable
 
 Costs, delays and waiting are the same on every run. Execution time depends on the computer, and it can shift the overall score slightly.
 
+## Outputs
+
+All pictures are in [`outputs/`](outputs). Numbers come from 30 runs per algorithm; full data is in [`sample_results/`](sample_results).
+
+### Application
+
+| | |
+|---|---|
+| **Control Centre** ![](outputs/01_control_centre.png) | **Railway corridor (real stations)** ![](outputs/02_railway_corridor_map.png) |
+| **Initial timetable: 8 conflicts** ![](outputs/03_initial_timetable_conflicts.png) | **Live optimization: GA vs FA** ![](outputs/04_live_optimization.png) |
+| **Train animation** ![](outputs/05_train_animation.png) | **Final verdict** ![](outputs/06_final_verdict.png) |
+
+### Results
+
+**Convergence:** best cost so far at each iteration (mean of 30 runs).
+![Convergence](outputs/07_convergence.png)
+
+**Final cost of all 30 runs:** each dot is one run.
+![Final cost](outputs/08_final_cost_30_runs.png)
+
+**Run time:** GA is about twice as fast.
+![Run time](outputs/09_run_time.png)
+
+**Train movement before and after optimization (6 trains):** waiting falls from 118 to 18 minutes and all conflicts disappear.
+![Schedule](outputs/10_schedule_before_after.png)
+
+**Parameter sensitivity:** GA changes little; FA depends strongly on the random step α.
+![Sensitivity](outputs/11_parameter_sensitivity.png)
+
 ## Limitations
 
 - Every station is assumed to have enough loop tracks for waiting trains.
@@ -109,16 +138,3 @@ python -m pytest
 ## Station data source
 
 Station order, coordinates and approximate distances: Wikipedia articles on [Konkan Railway](https://en.wikipedia.org/wiki/Konkan_Railway), [Karwar](https://en.wikipedia.org/wiki/Karwar_railway_station), [Asnoti](https://en.wikipedia.org/wiki/Asnoti_railway_station), [Loliem](https://en.wikipedia.org/wiki/Loliem_railway_station), [Canacona](https://en.wikipedia.org/wiki/Canacona_railway_station), [Balli](https://en.wikipedia.org/wiki/Balli_railway_station) and [Madgaon Junction](https://en.wikipedia.org/wiki/Madgaon_Junction_railway_station).
-
-## Presentation files
-
-- `SmartRail_Presentation.pptx`: slides with speaker notes. The last two slides are hidden study pages.
-- `SmartRail_Presentation.pdf`: the same slides for any PDF reader.
-- `SmartRail_Speaker_Notes.pdf`: every slide with what to say.
-
-## Report files
-
-- `SmartRail_AAT_Report.pdf` / `.docx`: AAT report in the department template, with the team cover page.
-- `SmartRail_Cover_Page.pdf` / `.docx`: the team cover page on its own (A4).
-- `SmartRail_Chapter_10_Preview.pdf`: Chapter 10 (team plan) on its own.
-- `Individual_Reports/`: the same report with one student's name and USN on the cover.
